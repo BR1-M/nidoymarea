@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nido &amp; Marea | Departamentos en San Miguel y Concón</title>
+<meta name="description" content="Departamentos equipados en San Miguel (Santiago) y frente al mar en Concón. Superanfitrión en Airbnb.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nido &amp; Marea">
+<meta property="og:description" content="Departamentos equipados en San Miguel (Santiago) y frente al mar en Concón.">
+<meta property="og:locale" content="es_CL">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:url" content="https://br1-m.github.io/nidoymarea/">
+<meta property="og:image" content="https://br1-m.github.io/nidoymarea/img/marea-1.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%230d4f63'/%3E%3Cpath d='M9 19c3 8 19 8 22 0' fill='none' stroke='%23f3eee8' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M11 15c3-3 6-3 9 0s6 3 9 0' fill='none' stroke='%23ef6a4c' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a small hospitality brand, calm and warm
+   IDEA the brand's two halves, city nest and sea tide, side by side like a postcard pair
+   PICTURE full-width diptych of real photos, Nido left and Marea right, wordmark on the seam
+   COLOUR white ground, deep sea #0d4f63 bands, Nido stone #5a4a3c, coral #ef6a4c accent
+   TYPE Fraunces 600 + Figtree
+   LAYOUT laptop: nav, diptych hero, two property bands, reasons, how to book, contact; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1416);--ink:light-dark(#14232a,#e8eef0);--mute:light-dark(#4d5d64,#a9b7bc);--sea:light-dark(#0d4f63,#123c4a);--seat:light-dark(#e6f1f4,#16262c);--nido:light-dark(#5a4a3c,#c9b39c);--nidot:light-dark(#f3eee8,#211c18);--seai:light-dark(#0d4f63,#7cc4d8);--acc:#ef6a4c;--line:light-dark(#dde4e6,#26343a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:24px}
+p{margin:0 0 12px;max-width:62ch}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Fraunces,serif;font-size:22px}
+.logo svg{width:34px;height:34px}
+nav ul{display:flex;gap:18px;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;color:var(--mute);font-weight:600;font-size:15px;padding:10px 0;display:inline-block}
+nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px;white-space:nowrap}
+.btn.solid{background:#c4442a;color:#fff}
+.btn.solid:hover{filter:brightness(1.07)}
+.btn.ghost{border-color:currentColor}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.hero{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:min(78svh,720px)}
+.hero figure{margin:0;position:relative;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover}
+.hero figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px max(4vw,16px) 22px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6));font-size:17px}
+.hero figcaption b{display:block;font-family:Fraunces,serif;font-size:30px;font-weight:600}
+.plate{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);background:var(--bg);padding:26px 34px 24px;border-radius:18px;text-align:center;width:min(460px,86vw);box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.plate h1{font-size:clamp(40px,5.4vw,60px)}
+.plate p{margin:10px auto 18px;color:var(--mute)}
+.plate .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.facts{display:flex;gap:10px 28px;flex-wrap:wrap;justify-content:center;padding:18px max(5vw,16px);border-bottom:1px solid var(--line);font-weight:600;color:var(--mute);font-size:15px}
+.facts span{text-align:center}
+.facts span b{color:var(--ink)}
+.line-nido{background:var(--nidot)}
+.line-marea{background:var(--seat)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:28px}
+.tag{font-weight:700;color:var(--nido)}
+.line-marea .tag{color:var(--seai)}
+.units{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px}
+.unit{background:var(--bg);border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.unit.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.gal{position:relative}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:4/3;background:#000}
+.unit.wide .strip{height:480px;aspect-ratio:auto}
+.strip::-webkit-scrollbar{display:none}
+.strip img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.arrows{position:absolute;right:12px;bottom:12px;display:flex;gap:8px}
+.arrows button{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#14232a;font-size:20px;cursor:pointer}
+.count{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.55);color:#fff;font-size:13px;padding:4px 10px;border-radius:99px}
+.body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.meta{color:var(--mute);font-size:15px}
+.rate{display:flex;gap:8px;align-items:center;font-weight:700;flex-wrap:wrap}
+.rate small{font-weight:600;color:var(--mute);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips li{border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:14px}
+.body .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.near{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px 28px;margin-top:30px;padding-top:24px;border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent)}
+.near b{display:block}
+.near span{color:var(--mute);font-size:15px}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px;margin-top:30px}
+.why svg{width:40px;height:40px;color:var(--seai);margin-bottom:10px}
+.why h3{font-size:20px;margin-bottom:6px}
+.why p{color:var(--mute);font-size:15px}
+.steps{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--acc);padding-top:14px}
+.steps li::before{content:counter(s);font-family:Fraunces,serif;font-size:40px;line-height:1;display:block;margin-bottom:8px;color:var(--acc)}
+.steps h3{margin-bottom:6px}
+.contact h2{margin-bottom:12px}
+.steps p{color:var(--mute);font-size:15px}
+.contact{background:var(--sea);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 48px;align-items:center}
+.contact p{color:#d7e8ee}
+.contact .btn.ghost{color:#fff}
+.contact .row{display:flex;gap:12px;flex-wrap:wrap}
+.cl{font-size:15px;color:#d7e8ee;margin-top:12px}
+footer{background:var(--sea);color:#cfe2e8;border-top:1px solid rgba(255,255,255,.15);font-size:14px}
+footer .wrap{display:flex;gap:10px 24px;flex-wrap:wrap;justify-content:space-between;padding:20px max(5vw,16px)}
+.lang{display:flex;gap:4px}
+.lang button{min-width:44px;min-height:36px;border:1px solid var(--line);background:none;color:var(--mute);border-radius:99px;font:700 13px Figtree,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer}
+.lang button:hover{color:var(--ink)}
+.lang button[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
+.lang button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(max-width:900px){.unit.wide{grid-template-columns:1fr}.unit.wide .strip{height:auto;aspect-ratio:4/3}}
+@media(max-width:760px){.hero{grid-template-columns:1fr 1fr;min-height:0}.hero figure{height:46svh;min-height:260px}.hero figcaption b{font-size:22px}.hero figcaption{font-size:14px;padding:40px 12px 50px;line-height:1.35}.plate{position:relative;left:auto;top:auto;transform:none;grid-column:1/-1;width:auto;margin:-36px 16px 0;box-shadow:0 6px 20px rgba(0,0,0,.12)}.head,.contact .wrap{grid-template-columns:1fr}nav ul{display:none}nav .wrap{flex-wrap:nowrap;gap:10px}.logo{font-size:20px}.lang{margin-left:auto;gap:3px}.lang button{min-width:32px;min-height:40px;padding:0 4px;font-size:12px}.lang{gap:2px}.logo{font-size:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Principal"><div class="wrap">
+  <a class="logo" href="#inicio" aria-label="Nido &amp; Marea">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#0d4f63"/><path d="M9 19c3 8 19 8 22 0" fill="none" stroke="#f3eee8" stroke-width="3" stroke-linecap="round"/><path d="M11 15c3-3 6-3 9 0s6 3 9 0" fill="none" stroke="#ef6a4c" stroke-width="2.6" stroke-linecap="round"/></svg>
+    Nido &amp; Marea
+  </a>
+  <ul>
+    <li><a href="#marea">Marea · Concón</a></li>
+    <li><a href="#nido">Nido · San Miguel</a></li>
+    <li><a href="#reservar" data-t="nav3">Cómo reservar</a></li>
+    <li><a href="#contacto" data-t="nav4">Contacto</a></li>
+  </ul>
+  <div class="lang" role="group" aria-label="Idioma / Language / Idioma">
+    <button type="button" data-lang="es" lang="es" aria-label="Español">ES</button>
+    <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+    <button type="button" data-lang="pt" lang="pt" aria-label="Português">PT</button>
+    <button type="button" data-lang="fr" lang="fr" aria-label="Français">FR</button>
+    <button type="button" data-lang="zh" lang="zh-Hans" aria-label="中文">中文</button>
+  </div>
+</div></nav>
+
+<header class="hero" id="inicio">
+  <figure><img src="img/marea-7.jpg" data-ta="alt2" alt="Piscina exterior frente al mar en Concón"><figcaption data-t="cap2"><b>Marea</b>Frente al mar en Concón</figcaption></figure>
+  <figure><img src="img/nido-altura-1.jpg" data-ta="alt1" alt="Estudio con cocina, cama y ventanal en San Miguel"><figcaption data-t="cap1"><b>Nido</b>Estudios en San Miguel, cerca del metro</figcaption></figure>
+  <div class="plate">
+    <h1>Nido &amp; Marea</h1>
+    <p data-t="lead">Departamentos equipados para llegar y quedarse: frente al mar o en la ciudad.</p>
+    <div class="row"><a class="btn solid" href="#marea" data-t="cta1">Ver departamentos</a><a class="btn ghost" href="#contacto" data-t="ask">Consultar</a></div>
+  </div>
+</header>
+
+<div class="facts">
+  <span data-t="f1"><b>Superanfitrión</b> en Airbnb</span>
+  <span data-t="f2"><b>Favorito entre huéspedes</b> en los 3 departamentos</span>
+  <span data-t="f3">Responde en <b>menos de una hora</b></span>
+</div>
+
+<section class="band line-marea" id="marea"><div class="wrap">
+  <div class="head">
+    <div><p class="tag">Marea · Concón</p><h2 data-t="mareaH">Despierta con el mar frente a ti</h2></div>
+    <p data-t="mareaP">Departamento de 2 dormitorios con terraza privada frente a Playa Los Lilenes, en un condominio con tres piscinas (una temperada) y jacuzzi.</p>
+  </div>
+  <div class="units" id="marea-units"></div>
+  <div class="near">
+    <div data-t="m1"><b>Playa Los Lilenes</b><span>Acceso directo desde el condominio</span></div>
+    <div data-t="m2"><b>Costa de Montemar</b><span>Unos 5 minutos a pie del Parque Avenida Costa de Montemar</span></div>
+    <div data-t="m3"><b>Borde costero</b><span>Ciclovía y Avenida Borgoño junto al condominio</span></div>
+  </div>
+</div></section>
+
+<section class="band line-nido" id="nido"><div class="wrap">
+  <div class="head">
+    <div><p class="tag">Nido · San Miguel, Santiago</p><h2 data-t="nidoH">Tu base en la ciudad, a pasos del metro</h2></div>
+    <p data-t="nidoP">Dos estudios equipados para una persona o una pareja: viajes de trabajo, estudios, controles médicos o un concierto. Cocina completa, wifi y estacionamiento incluido.</p>
+  </div>
+  <div class="units" id="nido-units"></div>
+  <div class="near">
+    <div data-t="n1"><b>Universidades</b><span>Autónoma, Bernardo O'Higgins y Facultad de Medicina Campus Sur de la U. de Chile</span></div>
+    <div data-t="n2"><b>Salud</b><span>Hospital Barros Luco</span></div>
+    <div data-t="n3"><b>Eventos</b><span>Estadio Monumental, Parque O'Higgins y Club Hípico a unos 4–5 km en línea recta</span></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2 data-t="whyH">Por qué quedarte con nosotros</h2>
+  <div class="why">
+    <div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="17" width="22" height="16" rx="3"/><path d="M14 17v-4a6 6 0 0 1 12 0v4"/><circle cx="20" cy="25" r="2"/></svg><h3 data-t="w1h">Llegada simple</h3><p data-t="w1p">Desde las 15:00, con conserjería avisada e instrucciones claras el día de tu llegada.</p></div>
+    <div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 30V12a3 3 0 0 1 3-3h18a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H14l-6 5z"/><path d="M15 17h10M15 21h6"/></svg><h3 data-t="w2h">Anfitrión presente</h3><p data-t="w2p">Superanfitrión, con 100% de respuesta y respuesta en menos de una hora.</p></div>
+    <div data-factura hidden><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 34V10l4-3 4 3 4-3 4 3 4-3v27"/><path d="M15 16h10M15 21h10M15 26h6"/></svg><h3 data-t="w3h">Factura para empresas</h3><p data-t="w3p">Estadías de trabajo y estadías largas con documento tributario.</p></div>
+    <div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="13" width="26" height="14" rx="4"/><circle cx="13" cy="27" r="3"/><circle cx="27" cy="27" r="3"/><path d="M11 13l3-5h12l3 5"/></svg><h3 data-t="w4h">Estacionamiento incluido</h3><p data-t="w4p">Un puesto en el edificio o condominio, sin costo extra.</p></div>
+  </div>
+</div></section>
+
+<section class="band line-nido" id="reservar"><div class="wrap">
+  <h2 data-t="nav3">Cómo reservar</h2>
+  <ol class="steps">
+    <li><h3 data-t="s1h">Elige tu departamento</h3><p data-t="s1p">Revisa fotos, comodidades y calificaciones de Marea o Nido.</p></li>
+    <li><h3 data-t="s2h">Reserva en Airbnb</h3><p data-t="s2p">Pago protegido y calendario al día. El botón te lleva directo al anuncio.</p></li>
+    <li><h3 data-t="s3h">¿Estadía larga o empresa?</h3><p data-t="s3p">Escríbenos y armamos una propuesta para semanas o meses<span data-factura hidden>, con factura</span>.</p></li>
+  </ol>
+</div></section>
+
+<section class="band contact" id="contacto"><div class="wrap">
+  <div><h2 data-t="cH">¿Tienes una consulta?</h2><p data-t="cP">Estadías largas, empresas, grupos o fechas especiales: cuéntanos qué necesitas.</p></div>
+  <div>
+    <div class="row" id="canales"></div>
+    <p class="cl" id="canales-nota" data-t="cNota" hidden>Escríbenos por Airbnb: abre el anuncio y usa “Contactar al anfitrión”.</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span data-t="ft1">© 2026 Nido &amp; Marea · Concón y San Miguel, Chile</span><span data-t="ft2">Reservas a través de Airbnb</span></div></footer>
+
+<script>
+{
+const WA = '';
+const IG = 'nidoymarea';
+const FACTURA = false;
+
+// IDIOMAS. El español está escrito en el HTML; aquí van inglés y portugués con las mismas claves (data-t / data-ta).
+const T = {
+  en: {
+    title: 'Nido & Marea | Apartments in San Miguel and Concón, Chile',
+    desc: 'Equipped apartments in San Miguel (Santiago) and oceanfront in Concón. Airbnb Superhost.',
+    nav3: 'How to book', nav4: 'Contact',
+    alt1: 'Studio with kitchen, bed and wide window in San Miguel', alt2: 'Outdoor pool facing the sea in Concón',
+    cap1: '<b>Nido</b>Studios in San Miguel, near the metro', cap2: '<b>Marea</b>Oceanfront in Concón',
+    lead: 'Equipped apartments to arrive and settle in: by the sea or in the city.',
+    cta1: 'See apartments', ask: 'Ask us',
+    f1: '<b>Superhost</b> on Airbnb', f2: '<b>Guest favorite</b> in all 3 apartments', f3: 'Replies in <b>under an hour</b>',
+    nidoH: 'Your city base, steps from the metro',
+    nidoP: 'Two equipped studios for one person or a couple: work trips, studies, medical appointments or a concert. Full kitchen, wifi and parking included.',
+    n1: "<b>Universities</b><span>Autónoma, Bernardo O'Higgins and the University of Chile Faculty of Medicine, Campus Sur</span>",
+    n2: '<b>Health</b><span>Barros Luco Hospital</span>',
+    n3: "<b>Events</b><span>Estadio Monumental, Parque O'Higgins and Club Hípico, about 4–5 km in a straight line</span>",
+    mareaH: 'Wake up facing the sea',
+    mareaP: '2-bedroom apartment with a private terrace facing Los Lilenes Beach, in a complex with three pools (one heated) and a jacuzzi.',
+    m1: '<b>Los Lilenes Beach</b><span>Direct access from the complex</span>',
+    m2: '<b>Costa de Montemar</b><span>About a 5-minute walk to Parque Avenida Costa de Montemar</span>',
+    m3: '<b>Seafront</b><span>Bike path and Avenida Borgoño next to the complex</span>',
+    whyH: 'Why stay with us',
+    w1h: 'Easy arrival', w1p: 'From 3 pm, with the front desk notified and clear instructions on your arrival day.',
+    w2h: 'A host who is there', w2p: 'Superhost, with a 100% response rate and replies in under an hour.',
+    w3h: 'Invoices for companies', w3p: 'Work stays and long stays with a tax invoice.',
+    w4h: 'Parking included', w4p: 'One space in the building or complex, at no extra cost.',
+    s1h: 'Choose your apartment', s1p: 'Browse photos, amenities and ratings for Marea or Nido.',
+    s2h: 'Book on Airbnb', s2p: 'Protected payment and an up-to-date calendar. The button takes you straight to the listing.',
+    s3h: 'Long stay or company?', s3p: 'Write to us and we will put together an offer for weeks or months<span data-factura hidden>, with an invoice</span>.',
+    cH: 'Any questions?', cP: 'Long stays, companies, groups or special dates: tell us what you need.',
+    cNota: 'Message us on Airbnb: open the listing and use “Contact host”.',
+    ft1: '© 2026 Nido &amp; Marea · Concón and San Miguel, Chile', ft2: 'Bookings through Airbnb',
+    rev: 'reviews on Airbnb · Guest favorite', book: 'Book on Airbnb', photos: 'Photos of', prev: 'Previous photo', next: 'Next photo',
+    wa: 'Hi, I would like to ask about ', waStay: 'a stay', dec: '.'
+  },
+  pt: {
+    title: 'Nido & Marea | Apartamentos em San Miguel e Concón, Chile',
+    desc: 'Apartamentos equipados em San Miguel (Santiago) e de frente para o mar em Concón. Superhost no Airbnb.',
+    nav3: 'Como reservar', nav4: 'Contato',
+    alt1: 'Estúdio com cozinha, cama e janela ampla em San Miguel', alt2: 'Piscina externa de frente para o mar em Concón',
+    cap1: '<b>Nido</b>Estúdios em San Miguel, perto do metrô', cap2: '<b>Marea</b>De frente para o mar em Concón',
+    lead: 'Apartamentos equipados para chegar e ficar: de frente para o mar ou na cidade.',
+    cta1: 'Ver apartamentos', ask: 'Fale conosco',
+    f1: '<b>Superhost</b> no Airbnb', f2: '<b>Preferido dos hóspedes</b> nos 3 apartamentos', f3: 'Responde em <b>menos de uma hora</b>',
+    nidoH: 'Sua base na cidade, a poucos passos do metrô',
+    nidoP: 'Dois estúdios equipados para uma pessoa ou um casal: viagens a trabalho, estudos, consultas médicas ou um show. Cozinha completa, wi-fi e estacionamento incluído.',
+    n1: "<b>Universidades</b><span>Autónoma, Bernardo O'Higgins e Faculdade de Medicina Campus Sur da Universidad de Chile</span>",
+    n2: '<b>Saúde</b><span>Hospital Barros Luco</span>',
+    n3: "<b>Eventos</b><span>Estadio Monumental, Parque O'Higgins e Club Hípico a cerca de 4–5 km em linha reta</span>",
+    mareaH: 'Acorde com o mar à sua frente',
+    mareaP: 'Apartamento de 2 quartos com terraço privativo de frente para a Praia Los Lilenes, em um condomínio com três piscinas (uma aquecida) e jacuzzi.',
+    m1: '<b>Praia Los Lilenes</b><span>Acesso direto pelo condomínio</span>',
+    m2: '<b>Costa de Montemar</b><span>Cerca de 5 minutos a pé do Parque Avenida Costa de Montemar</span>',
+    m3: '<b>Orla</b><span>Ciclovia e Avenida Borgoño ao lado do condomínio</span>',
+    whyH: 'Por que se hospedar conosco',
+    w1h: 'Chegada simples', w1p: 'A partir das 15h, com a portaria avisada e instruções claras no dia da sua chegada.',
+    w2h: 'Anfitrião presente', w2p: 'Superhost, com 100% de respostas e resposta em menos de uma hora.',
+    w3h: 'Nota fiscal para empresas', w3p: 'Estadias a trabalho e estadias longas com documento fiscal.',
+    w4h: 'Estacionamento incluído', w4p: 'Uma vaga no prédio ou condomínio, sem custo extra.',
+    s1h: 'Escolha seu apartamento', s1p: 'Veja fotos, comodidades e avaliações da Marea ou do Nido.',
+    s2h: 'Reserve no Airbnb', s2p: 'Pagamento protegido e calendário atualizado. O botão leva direto ao anúncio.',
+    s3h: 'Estadia longa ou empresa?', s3p: 'Escreva para nós e montamos uma proposta para semanas ou meses<span data-factura hidden>, com nota fiscal</span>.',
+    cH: 'Tem alguma dúvida?', cP: 'Estadias longas, empresas, grupos ou datas especiais: conte o que você precisa.',
+    cNota: 'Fale conosco pelo Airbnb: abra o anúncio e use “Contatar anfitrião”.',
+    ft1: '© 2026 Nido &amp; Marea · Concón e San Miguel, Chile', ft2: 'Reservas pelo Airbnb',
+    rev: 'avaliações no Airbnb · Preferido dos hóspedes', book: 'Reservar no Airbnb', photos: 'Fotos de', prev: 'Foto anterior', next: 'Próxima foto',
+    wa: 'Olá, quero perguntar sobre ', waStay: 'uma estadia', dec: ','
+  }
+};
+T.fr = {
+  title: 'Nido & Marea | Appartements à Concón et San Miguel, Chili',
+  desc: 'Appartements équipés face à la mer à Concón et à San Miguel (Santiago). Superhôte Airbnb.',
+  nav3: 'Comment réserver', nav4: 'Contact',
+  alt1: 'Studio avec cuisine, lit et grande fenêtre à San Miguel', alt2: 'Piscine extérieure face à la mer à Concón',
+  cap1: '<b>Nido</b>Studios à San Miguel, près du métro', cap2: '<b>Marea</b>Face à la mer à Concón',
+  lead: 'Des appartements équipés pour arriver et s’installer : face à la mer ou en ville.',
+  cta1: 'Voir les appartements', ask: 'Nous contacter',
+  f1: '<b>Superhôte</b> sur Airbnb', f2: '<b>Coup de cœur voyageurs</b> pour les 3 appartements', f3: 'Réponse en <b>moins d’une heure</b>',
+  nidoH: 'Votre pied-à-terre en ville, à deux pas du métro',
+  nidoP: 'Deux studios équipés pour une personne ou un couple : voyages d’affaires, études, rendez-vous médicaux ou concert. Cuisine complète, wifi et stationnement inclus.',
+  n1: "<b>Universités</b><span>Autónoma, Bernardo O'Higgins et Faculté de médecine Campus Sur de l’Université du Chili</span>",
+  n2: '<b>Santé</b><span>Hôpital Barros Luco</span>',
+  n3: "<b>Événements</b><span>Estadio Monumental, Parque O'Higgins et Club Hípico à environ 4–5 km à vol d’oiseau</span>",
+  mareaH: 'Réveillez-vous face à la mer',
+  mareaP: 'Appartement de 2 chambres avec terrasse privée face à la plage Los Lilenes, dans une résidence avec trois piscines (dont une chauffée) et un jacuzzi.',
+  m1: '<b>Plage Los Lilenes</b><span>Accès direct depuis la résidence</span>',
+  m2: '<b>Costa de Montemar</b><span>Environ 5 minutes à pied du Parque Avenida Costa de Montemar</span>',
+  m3: '<b>Front de mer</b><span>Piste cyclable et Avenida Borgoño au pied de la résidence</span>',
+  whyH: 'Pourquoi séjourner chez nous',
+  w1h: 'Arrivée simple', w1p: 'À partir de 15 h, avec la conciergerie prévenue et des instructions claires le jour de votre arrivée.',
+  w2h: 'Un hôte présent', w2p: 'Superhôte, avec 100 % de réponses en moins d’une heure.',
+  w3h: 'Factures pour les entreprises', w3p: 'Séjours professionnels et longs séjours avec facture.',
+  w4h: 'Stationnement inclus', w4p: 'Une place dans l’immeuble ou la résidence, sans supplément.',
+  s1h: 'Choisissez votre appartement', s1p: 'Consultez les photos, les équipements et les notes de Marea ou Nido.',
+  s2h: 'Réservez sur Airbnb', s2p: 'Paiement protégé et calendrier à jour. Le bouton vous mène directement à l’annonce.',
+  s3h: 'Long séjour ou entreprise ?', s3p: 'Écrivez-nous et nous préparons une offre pour des semaines ou des mois<span data-factura hidden>, avec facture</span>.',
+  cH: 'Une question ?', cP: 'Longs séjours, entreprises, groupes ou dates particulières : dites-nous ce qu’il vous faut.',
+  cNota: 'Écrivez-nous sur Airbnb : ouvrez l’annonce et utilisez « Contacter l’hôte ».',
+  ft1: '© 2026 Nido &amp; Marea · Concón et San Miguel, Chili', ft2: 'Réservations via Airbnb',
+  rev: 'commentaires sur Airbnb · Coup de cœur voyageurs', book: 'Réserver sur Airbnb', photos: 'Photos de', prev: 'Photo précédente', next: 'Photo suivante',
+  wa: 'Bonjour, je souhaite des renseignements sur ', waStay: 'un séjour', dec: ','
+};
+T.zh = {
+  title: 'Nido & Marea | 智利 Concón 与 San Miguel 公寓',
+  desc: 'Concón 海景公寓与圣地亚哥 San Miguel 公寓，设施齐全。Airbnb 超赞房东。',
+  nav3: '预订方式', nav4: '联系我们',
+  alt1: 'San Miguel 带厨房、床和大窗户的单间公寓', alt2: 'Concón 面朝大海的室外泳池',
+  cap1: '<b>Nido</b>San Miguel 单间公寓，靠近地铁', cap2: '<b>Marea</b>Concón 海滨',
+  lead: '设施齐全的公寓，拎包入住：海边或城市。',
+  cta1: '查看公寓', ask: '咨询',
+  f1: 'Airbnb <b>超赞房东</b>', f2: '3 套公寓均获<b>房客推荐</b>', f3: '<b>一小时内</b>回复',
+  nidoH: '城市落脚点，步行可达地铁',
+  nidoP: '两套设施齐全的单间公寓，适合单人或情侣：出差、求学、就医或看演唱会。配有完整厨房、无线网络和停车位。',
+  n1: "<b>大学</b><span>Autónoma 大学、Bernardo O'Higgins 大学和智利大学医学院南校区</span>",
+  n2: '<b>医疗</b><span>Barros Luco 医院</span>',
+  n3: "<b>活动场馆</b><span>纪念碑体育场、O'Higgins 公园和 Club Hípico 赛马场，直线距离约 4–5 公里</span>",
+  mareaH: '醒来即见大海',
+  mareaP: '两居室公寓，带私人露台，面向 Los Lilenes 海滩；小区设有三个泳池（其中一个恒温）和按摩浴缸。',
+  m1: '<b>Los Lilenes 海滩</b><span>从小区直达</span>',
+  m2: '<b>Costa de Montemar</b><span>步行约 5 分钟到 Costa de Montemar 大道公园</span>',
+  m3: '<b>海滨步道</b><span>小区旁即是自行车道和 Borgoño 大道</span>',
+  whyH: '为什么选择我们',
+  w1h: '入住简单', w1p: '下午 3 点起入住，我们会提前通知门卫，并在抵达当天发送清晰指引。',
+  w2h: '房东随时在线', w2p: '超赞房东，回复率 100%，一小时内回复。',
+  w3h: '可为企业开具发票', w3p: '出差和长住可提供税务发票。',
+  w4h: '含停车位', w4p: '楼内或小区内一个车位，不另收费。',
+  s1h: '选择公寓', s1p: '查看 Marea 或 Nido 的照片、设施和评分。',
+  s2h: '在 Airbnb 预订', s2p: '付款有保障，日历实时更新。按钮直达房源页面。',
+  s3h: '长住或企业入住？', s3p: '联系我们，为您制定按周或按月的方案<span data-factura hidden>，可开发票</span>。',
+  cH: '有问题吗？', cP: '长住、企业、团体或特殊日期：请告诉我们您的需求。',
+  cNota: '请在 Airbnb 联系我们：打开房源页面，点击“联系房东”。',
+  ft1: '© 2026 Nido &amp; Marea · 智利 Concón 与 San Miguel', ft2: '通过 Airbnb 预订',
+  rev: '条 Airbnb 评价 · 房客推荐', book: '在 Airbnb 预订', photos: '照片：', prev: '上一张', next: '下一张',
+  wa: '您好，我想咨询 ', waStay: '住宿', dec: '.'
+};
+const EXTRA = {
+  'Estudio Jardín': {
+    fr:{sub:'Étage bas, lumineux, avec vue sur les arbres', guests:'2 voyageurs · 1 lit double · 1 salle de bain', chips:['Cuisine équipée','Wifi','Espace de travail','Stationnement','Ascenseur','Laverie dans l’immeuble (payante)'], alts:['Studio avec table dressée et lit double','Lit double près de la fenêtre','Coin repas avec vue depuis la fenêtre','Cuisine équipée','Salle de bain avec miroir éclairé']},
+    zh:{sub:'低楼层，采光好，窗外可见绿树', guests:'2 位房客 · 1 张双人床 · 1 间卫浴', chips:['设备齐全的厨房','无线网络','办公区','停车位','电梯','楼内洗衣房（收费）'], alts:['摆好餐具的单间与双人床','窗边双人床','可看窗景的用餐区','设备齐全的厨房','带灯镜的浴室']}},
+  'Estudio Altura': {
+    fr:{sub:'Étage élevé avec vue panoramique sur Santiago', guests:'2 voyageurs · 1 lit double · 1 salle de bain', chips:['Cuisine équipée','Wifi','Stationnement','Ascenseur','Laverie dans l’immeuble (payante)'], alts:['Studio avec cuisine, lit double et grande fenêtre','Table dressée, lit double et grande fenêtre','Coin télévision et bureau','Cuisine équipée','Salle de bain avec miroir éclairé']},
+    zh:{sub:'高楼层，圣地亚哥全景', guests:'2 位房客 · 1 张双人床 · 1 间卫浴', chips:['设备齐全的厨房','无线网络','停车位','电梯','楼内洗衣房（收费）'], alts:['带厨房、双人床和大窗户的单间','餐桌、双人床和大窗户','电视区与书桌','设备齐全的厨房','带灯镜的浴室']}},
+  'Marea Lilenes': {
+    fr:{sub:'2 chambres, terrasse privée avec vue mer', guests:'5 voyageurs · 2 chambres · 4 lits · 2 salles de bain', chips:['Vue sur la mer','Terrasse privée','3 piscines, dont une chauffée','Jacuzzi','Accès à la plage','Stationnement','Wifi'], alts:['Vue sur la baie depuis le haut de la résidence','Horizon marin depuis l’appartement','Salon avec télévision ouvrant sur la terrasse','Salle à manger et salon avec télévision','Terrasse avec chaises et vue mer','Coucher de soleil à Concón','Piscine extérieure face à la mer','Terrasse supérieure avec vue mer','Plage Los Lilenes']},
+    zh:{sub:'两居室，私人海景露台', guests:'5 位房客 · 2 间卧室 · 4 张床 · 2 间卫浴', chips:['海景','私人露台','3 个泳池（1 个恒温）','按摩浴缸','直达海滩','停车位','无线网络'], alts:['从小区高处俯瞰海湾','从公寓望见的海平线','带电视并通往露台的客厅','带电视的餐厅与客厅','带座椅的海景露台','Concón 日落','面朝大海的室外泳池','顶层海景露台','Los Lilenes 海滩']}}
+};
+// El español se toma del HTML al cargar, así no se escribe dos veces.
+T.es = {title: document.title, desc: document.querySelector('meta[name=description]').content,
+  rev: 'reseñas en Airbnb · Favorito entre huéspedes', book: 'Reservar en Airbnb', photos: 'Fotos de', prev: 'Foto anterior', next: 'Foto siguiente',
+  wa: 'Hola, quiero consultar por ', waStay: 'una estadía', dec: ','};
+document.querySelectorAll('[data-t]').forEach(e => { T.es[e.dataset.t] = e.innerHTML; });
+document.querySelectorAll('[data-ta]').forEach(e => { T.es[e.dataset.ta] = e.alt; });
+
+const units = {
+  nido: [
+    {name:'Estudio Jardín', img:'nido-jardin', rate:4.89, rev:28, url:'https://www.airbnb.cl/rooms/1348443713967099175', txt:{
+      es:{sub:'Piso bajo, luminoso y con vista a los árboles', guests:'2 huéspedes · 1 cama doble · 1 baño',
+          chips:['Cocina equipada','Wifi','Zona de trabajo','Estacionamiento','Ascensor','Lavandería en el edificio (pagada)'],
+          alts:['Estudio con mesa puesta y cama doble','Cama doble junto a la ventana','Comedor con vista desde la ventana','Cocina equipada','Baño con espejo iluminado']},
+      en:{sub:'Low floor, bright, with a view of the trees', guests:'2 guests · 1 double bed · 1 bath',
+          chips:['Equipped kitchen','Wifi','Workspace','Parking','Elevator','Laundry in the building (paid)'],
+          alts:['Studio with a set table and double bed','Double bed by the window','Dining area with a window view','Equipped kitchen','Bathroom with a lit mirror']},
+      pt:{sub:'Andar baixo, iluminado e com vista para as árvores', guests:'2 hóspedes · 1 cama de casal · 1 banheiro',
+          chips:['Cozinha equipada','Wi-fi','Espaço de trabalho','Estacionamento','Elevador','Lavanderia no prédio (paga)'],
+          alts:['Estúdio com mesa posta e cama de casal','Cama de casal junto à janela','Área de jantar com vista da janela','Cozinha equipada','Banheiro com espelho iluminado']}}},
+    {name:'Estudio Altura', img:'nido-altura', rate:4.96, rev:23, url:'https://www.airbnb.cl/rooms/1328122493523186215', txt:{
+      es:{sub:'Piso alto con vista panorámica de Santiago', guests:'2 huéspedes · 1 cama doble · 1 baño',
+          chips:['Cocina equipada','Wifi','Estacionamiento','Ascensor','Lavandería en el edificio (pagada)'],
+          alts:['Estudio con cocina, cama doble y ventanal','Mesa puesta, cama doble y ventanal','Zona de televisión y escritorio','Cocina equipada','Baño con espejo iluminado']},
+      en:{sub:'High floor with a panoramic view of Santiago', guests:'2 guests · 1 double bed · 1 bath',
+          chips:['Equipped kitchen','Wifi','Parking','Elevator','Laundry in the building (paid)'],
+          alts:['Studio with kitchen, double bed and wide window','Set table, double bed and wide window','TV area and desk','Equipped kitchen','Bathroom with a lit mirror']},
+      pt:{sub:'Andar alto com vista panorâmica de Santiago', guests:'2 hóspedes · 1 cama de casal · 1 banheiro',
+          chips:['Cozinha equipada','Wi-fi','Estacionamento','Elevador','Lavanderia no prédio (paga)'],
+          alts:['Estúdio com cozinha, cama de casal e janela ampla','Mesa posta, cama de casal e janela ampla','Área de TV e escrivaninha','Cozinha equipada','Banheiro com espelho iluminado']}}}
+  ],
+  marea: [
+    {name:'Marea Lilenes', img:'marea', rate:4.92, rev:12, url:'https://www.airbnb.cl/rooms/1720734117254457786', wide:true, txt:{
+      es:{sub:'2 dormitorios, terraza privada con vista al mar', guests:'5 huéspedes · 2 dormitorios · 4 camas · 2 baños',
+          chips:['Vista al mar','Terraza privada','3 piscinas, una temperada','Jacuzzi','Acceso a la playa','Estacionamiento','Wifi'],
+          alts:['Vista de la bahía desde lo alto del condominio','Horizonte del mar desde el departamento','Living con televisor y salida a la terraza','Comedor y living con televisor','Terraza con sillas y vista al mar','Atardecer en Concón','Piscina exterior frente al mar','Terraza superior con vista al mar','Playa Los Lilenes']},
+      en:{sub:'2 bedrooms, private terrace with sea view', guests:'5 guests · 2 bedrooms · 4 beds · 2 baths',
+          chips:['Sea view','Private terrace','3 pools, one heated','Jacuzzi','Beach access','Parking','Wifi'],
+          alts:['View of the bay from the top of the complex','Sea horizon from the apartment','Living room with TV opening onto the terrace','Dining and living room with TV','Terrace with chairs and sea view','Sunset in Concón','Outdoor pool facing the sea','Rooftop terrace with sea view','Los Lilenes Beach']},
+      pt:{sub:'2 quartos, terraço privativo com vista para o mar', guests:'5 hóspedes · 2 quartos · 4 camas · 2 banheiros',
+          chips:['Vista para o mar','Terraço privativo','3 piscinas, uma aquecida','Jacuzzi','Acesso à praia','Estacionamento','Wi-fi'],
+          alts:['Vista da baía do alto do condomínio','Horizonte do mar visto do apartamento','Sala com TV e saída para o terraço','Sala de jantar e estar com TV','Terraço com cadeiras e vista para o mar','Entardecer em Concón','Piscina externa de frente para o mar','Terraço superior com vista para o mar','Praia Los Lilenes']}}}
+  ]
+};
+for (const u of [...units.nido, ...units.marea]) Object.assign(u.txt, EXTRA[u.name]);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L = T.es;
+const waLink = u => WA ? `https://wa.me/${WA}?text=${encodeURIComponent(L.wa + u)}` : '#contacto';
+const card = (u, k) => { const x = u.txt[k]; return `<article class="unit${u.wide ? ' wide' : ''}">
+  <div class="gal"><div class="strip" tabindex="0" aria-label="${esc(L.photos + ' ' + u.name)}">${x.alts.map((a,i)=>`<img src="img/${u.img}-${i+1}.jpg" alt="${esc(a)}" loading="${i ? 'lazy' : 'eager'}">`).join('')}</div>
+    <span class="count">1 / ${x.alts.length}</span>
+    <div class="arrows"><button type="button" data-d="-1" aria-label="${esc(L.prev)}">‹</button><button type="button" data-d="1" aria-label="${esc(L.next)}">›</button></div></div>
+  <div class="body">
+    <h3>${esc(u.name)}</h3><div class="meta">${esc(x.sub)}<br>${esc(x.guests)}</div>
+    <div class="rate">★ ${u.rate.toFixed(2).replace('.', L.dec)} <small>${u.rev} ${esc(L.rev)}</small></div>
+    <ul class="chips">${x.chips.map(c=>`<li>${esc(c)}</li>`).join('')}</ul>
+    <div class="row"><a class="btn solid" href="${u.url}">${esc(L.book)}</a><a class="btn ghost" href="${waLink(u.name)}">${esc(L.ask)}</a></div>
+  </div></article>`; };
+const initGal = g => {
+  const s = g.querySelector('.strip'), c = g.querySelector('.count'), n = s.children.length;
+  const idx = () => Math.round(s.scrollLeft / s.clientWidth);
+  let cur = 0, ultimo = 0; // clics seguidos parten de la última foto pedida; si no, de la visible
+  const go = d => { const ya = Date.now(); if (ya - ultimo > 600) cur = idx(); ultimo = ya; const i = cur = Math.max(0, Math.min(n - 1, cur + d)); s.scrollTo({left: i * s.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'}); };
+  s.addEventListener('scroll', () => { c.textContent = (idx() + 1) + ' / ' + n; }, {passive: true});
+  g.querySelectorAll('button').forEach(b => b.addEventListener('click', () => go(+b.dataset.d)));
+  s.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+};
+const link = (href, text, solid) => `<a class="btn ${solid ? 'solid' : 'ghost'}" href="${esc(href)}">${esc(text)}</a>`;
+
+const setLang = k => {
+  if (!T[k]) k = 'es';
+  L = T[k];
+  document.documentElement.lang = k;
+  document.title = L.title;
+  document.querySelector('meta[name=description]').content = L.desc;
+  document.querySelectorAll('[data-t]').forEach(e => { if (L[e.dataset.t] != null) e.innerHTML = L[e.dataset.t]; });
+  document.querySelectorAll('[data-ta]').forEach(e => { if (L[e.dataset.ta] != null) e.alt = L[e.dataset.ta]; });
+  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === k));
+  for (const z of ['marea', 'nido']) {
+    const box = document.getElementById(z + '-units');
+    box.innerHTML = units[z].map(u => card(u, k)).join('');
+    box.querySelectorAll('.gal').forEach(initGal);
+  }
+  const canales = [];
+  if (WA) canales.push(link(waLink(L.waStay), 'WhatsApp', true));
+  if (IG) canales.push(link('https://www.instagram.com/' + IG + '/', 'Instagram @' + IG, !WA));
+  // Los 3 anuncios de Airbnb siempre están: ahí se reserva y se escribe al anfitrión.
+  for (const u of [...units.marea, ...units.nido]) canales.push(link(u.url, u.name, false));
+  document.getElementById('canales-nota').hidden = false;
+  document.getElementById('canales').innerHTML = canales.join('');
+  if (FACTURA) document.querySelectorAll('[data-factura]').forEach(e => { e.hidden = false; });
+  try { localStorage.setItem('nm-lang', k); } catch (e) {}
+  const url = new URL(location.href);
+  if (k === 'es') url.searchParams.delete('lang'); else url.searchParams.set('lang', k);
+  history.replaceState(null, '', url);
+};
+document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+// Idioma inicial: ?lang=en|pt en el enlace, si no lo último elegido, si no el idioma del navegador.
+let guardado = null; try { guardado = localStorage.getItem('nm-lang'); } catch (e) {}
+const nav = (navigator.language || 'es').slice(0, 2).toLowerCase();
+setLang(new URLSearchParams(location.search).get('lang') || guardado || (T[nav] ? nav : 'es'));
+}
+</script>
+</body>
+</html>
