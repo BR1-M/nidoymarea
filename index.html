@@ -12,27 +12,22 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="pt_BR">
 <meta property="og:url" content="https://br1-m.github.io/nidoymarea/">
-<meta property="og:image" content="https://br1-m.github.io/nidoymarea/img/marea-7.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%230d4f63'/%3E%3Cpath d='M9 19c3 8 19 8 22 0' fill='none' stroke='%23f3eee8' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M11 15c3-3 6-3 9 0s6 3 9 0' fill='none' stroke='%23ef6a4c' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:image" content="https://br1-m.github.io/nidoymarea/img/compartir.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20256%20256%22%3E%3Ccircle%20cx%3D%22128%22%20cy%3D%22128%22%20r%3D%22128%22%20fill%3D%22%231F6F7A%22/%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.6%22%20stroke-linejoin%3D%22miter%22%3E%3Cpath%20d%3D%22M105%20101V45L151%2099V43%22/%3E%3Cpath%20d%3D%22M101%20216V160L128%20198L155%20160V216%22/%3E%3Cpath%20d%3D%22M59%20133Q76%20118%2093%20130T127%20130T161%20130T196%20127%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3C/svg%3E">
+<meta name="theme-color" content="#1F6F7A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: a small hospitality brand, calm and warm
-   IDEA the brand's two halves, city nest and sea tide, side by side like a postcard pair
-   PICTURE full-width diptych of real photos, Nido left and Marea right, wordmark on the seam
-   COLOUR white ground, deep sea #0d4f63 bands, Nido stone #5a4a3c, coral #ef6a4c accent
-   TYPE Fraunces 600 + Figtree
-   LAYOUT laptop: nav, diptych hero, two property bands, reasons, how to book, contact; phone: stacked */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1416);--ink:light-dark(#14232a,#e8eef0);--mute:light-dark(#4d5d64,#a9b7bc);--sea:light-dark(#0d4f63,#123c4a);--seat:light-dark(#e6f1f4,#16262c);--nido:light-dark(#5a4a3c,#c9b39c);--nidot:light-dark(#f3eee8,#211c18);--seai:light-dark(#0d4f63,#7cc4d8);--acc:#ef6a4c;--line:light-dark(#dde4e6,#26343a)}
+:root{color-scheme:light dark;--bg:light-dark(#EAF6F6,#0c1d21);--card:light-dark(#ffffff,#122a2f);--ink:light-dark(#12525E,#e4f2f3);--mute:light-dark(#3f6b74,#a6c6ca);--sea:light-dark(#1F6F7A,#15535c);--seat:light-dark(#dcefef,#10262b);--nido:light-dark(#12525E,#a6d3d8);--nidot:light-dark(#EAF6F6,#0c1d21);--seai:light-dark(#1F6F7A,#8fd0d8);--acc:#EA7250;--line:light-dark(#c9e2e2,#25454b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Josefin Sans',system-ui,sans-serif;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:'Josefin Sans',system-ui,sans-serif;font-weight:600;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
 h2{font-size:clamp(30px,4vw,44px)}
 h3{font-size:24px}
 p{margin:0 0 12px;max-width:62ch}
@@ -40,13 +35,13 @@ p{margin:0 0 12px;max-width:62ch}
 .band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Fraunces,serif;font-size:22px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Josefin Sans',sans-serif;font-size:22px}
 .logo svg{width:34px;height:34px}
 nav ul{display:flex;gap:18px;list-style:none;margin:0 0 0 auto;padding:0;flex-wrap:wrap}
 nav ul a{text-decoration:none;color:var(--mute);font-weight:600;font-size:15px;padding:10px 0;display:inline-block}
 nav ul a:hover{color:var(--ink)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px;white-space:nowrap}
-.btn.solid{background:#c4442a;color:#fff}
+.btn.solid{background:#1F6F7A;color:#fff}
 .btn.solid:hover{filter:brightness(1.07)}
 .btn.ghost{border-color:currentColor}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
@@ -54,7 +49,7 @@ nav ul a:hover{color:var(--ink)}
 .hero figure{margin:0;position:relative;overflow:hidden}
 .hero img{width:100%;height:100%;object-fit:cover}
 .hero figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px max(4vw,16px) 22px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6));font-size:17px}
-.hero figcaption b{display:block;font-family:Fraunces,serif;font-size:30px;font-weight:600}
+.hero figcaption b{display:block;font-family:'Josefin Sans',sans-serif;font-size:30px;font-weight:600}
 .plate{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);background:var(--bg);padding:26px 34px 24px;border-radius:18px;text-align:center;width:min(460px,86vw);box-shadow:0 10px 30px rgba(0,0,0,.18)}
 .plate h1{font-size:clamp(40px,5.4vw,60px)}
 .plate p{margin:10px auto 18px;color:var(--mute)}
@@ -94,7 +89,7 @@ nav ul a:hover{color:var(--ink)}
 .why p{color:var(--mute);font-size:15px}
 .steps{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px;counter-reset:s}
 .steps li{counter-increment:s;border-top:3px solid var(--acc);padding-top:14px}
-.steps li::before{content:counter(s);font-family:Fraunces,serif;font-size:40px;line-height:1;display:block;margin-bottom:8px;color:var(--acc)}
+.steps li::before{content:counter(s);font-family:'Josefin Sans',sans-serif;font-size:40px;line-height:1;display:block;margin-bottom:8px;color:var(--acc)}
 .steps h3{margin-bottom:6px}
 .contact h2{margin-bottom:12px}
 .steps p{color:var(--mute);font-size:15px}
@@ -107,19 +102,28 @@ nav ul a:hover{color:var(--ink)}
 footer{background:var(--sea);color:#cfe2e8;border-top:1px solid rgba(255,255,255,.15);font-size:14px}
 footer .wrap{display:flex;gap:10px 24px;flex-wrap:wrap;justify-content:space-between;padding:20px max(5vw,16px)}
 .lang{display:flex;gap:4px}
-.lang button{min-width:44px;min-height:36px;border:1px solid var(--line);background:none;color:var(--mute);border-radius:99px;font:700 13px Figtree,system-ui,sans-serif;letter-spacing:.04em;cursor:pointer}
+.lang button{min-width:44px;min-height:36px;border:1px solid var(--line);background:none;color:var(--mute);border-radius:99px;font:700 13px 'Josefin Sans',system-ui,sans-serif;letter-spacing:.04em;cursor:pointer}
 .lang button:hover{color:var(--ink)}
 .lang button[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
 .lang button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 @media(max-width:900px){.unit.wide{grid-template-columns:1fr}.unit.wide .strip{height:auto;aspect-ratio:4/3}}
 @media(max-width:760px){.hero{grid-template-columns:1fr 1fr;min-height:0}.hero figure{height:46svh;min-height:260px}.hero figcaption b{font-size:22px}.hero figcaption{font-size:14px;padding:40px 12px 50px;line-height:1.35}.plate{position:relative;left:auto;top:auto;transform:none;grid-column:1/-1;width:auto;margin:-36px 16px 0;box-shadow:0 6px 20px rgba(0,0,0,.12)}.head,.contact .wrap{grid-template-columns:1fr}nav ul{display:none}nav .wrap{flex-wrap:nowrap;gap:10px}.logo{font-size:20px}.lang{margin-left:auto;gap:3px}.lang button{min-width:32px;min-height:40px;padding:0 4px;font-size:12px}.lang{gap:2px}.logo{font-size:17px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* marca 30-dic */
+body{font-size:17px}
+h1,h2,h3,.logo,.hero figcaption b,.steps li::before{font-weight:300;letter-spacing:0}
+h3{font-weight:400}
+.tag{text-transform:uppercase;letter-spacing:.22em;font-weight:600;font-size:14px}
+.tag::after{content:"";display:block;width:60px;height:2px;background:var(--acc);margin-top:10px}
+.unit,.plate{background:var(--card)}
+.logo svg{border-radius:50%}
+.logo{text-transform:uppercase;letter-spacing:.18em;font-size:18px;font-weight:400}
 </style>
 </head>
 <body>
 <nav aria-label="Principal"><div class="wrap">
   <a class="logo" href="#inicio" aria-label="Nido &amp; Marea">
-    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#0d4f63"/><path d="M9 19c3 8 19 8 22 0" fill="none" stroke="#f3eee8" stroke-width="3" stroke-linecap="round"/><path d="M11 15c3-3 6-3 9 0s6 3 9 0" fill="none" stroke="#ef6a4c" stroke-width="2.6" stroke-linecap="round"/></svg>
+    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><circle cx="128" cy="128" r="128" fill="#1F6F7A"/><g fill="none" stroke="#fff" stroke-width="3.6" stroke-linejoin="miter"><path d="M105 101V45L151 99V43"/><path d="M101 216V160L128 198L155 160V216"/><path d="M59 133Q76 118 93 130T127 130T161 130T196 127" stroke-linecap="round"/></g></svg>
     Nido &amp; Marea
   </a>
   <ul>
