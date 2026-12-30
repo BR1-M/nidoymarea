@@ -147,7 +147,7 @@ h3{font-weight:400}
   <div class="plate">
     <h1>Nido &amp; Marea</h1>
     <p data-t="lead">Departamentos equipados para llegar y quedarse: frente al mar o en la ciudad.</p>
-    <div class="row"><a class="btn solid" href="#marea" data-t="cta1">Ver departamentos</a><a class="btn ghost" href="#contacto" data-t="ask">Consultar</a></div>
+    <div class="row"><a class="btn solid" href="#marea" data-t="cta1">Ver departamentos</a><a class="btn ghost" href="#marea" data-t="ask">Reservar</a></div>
   </div>
 </header>
 
@@ -227,7 +227,7 @@ const T = {
     alt1: 'Studio with kitchen, bed and wide window in San Miguel', alt2: 'Outdoor pool facing the sea in Concón',
     cap1: '<b>Nido</b>Studios in San Miguel, near the metro', cap2: '<b>Marea</b>Oceanfront in Concón',
     lead: 'Equipped apartments to arrive and settle in: by the sea or in the city.',
-    cta1: 'See apartments', ask: 'Ask us',
+    cta1: 'See apartments', ask: 'Book',
     f1: '<b>Superhost</b> on Airbnb', f2: '<b>Guest favorite</b> in all 3 apartments', f3: 'Replies in <b>under an hour</b>',
     nidoH: 'Your city base, steps from the metro',
     nidoP: 'Two equipped studios for one person or a couple: work trips, studies, medical appointments or a concert. Full kitchen, wifi and parking included.',
@@ -260,7 +260,7 @@ const T = {
     alt1: 'Estúdio com cozinha, cama e janela ampla em San Miguel', alt2: 'Piscina externa de frente para o mar em Concón',
     cap1: '<b>Nido</b>Estúdios em San Miguel, perto do metrô', cap2: '<b>Marea</b>De frente para o mar em Concón',
     lead: 'Apartamentos equipados para chegar e ficar: de frente para o mar ou na cidade.',
-    cta1: 'Ver apartamentos', ask: 'Fale conosco',
+    cta1: 'Ver apartamentos', ask: 'Reservar',
     f1: '<b>Superhost</b> no Airbnb', f2: '<b>Preferido dos hóspedes</b> nos 3 apartamentos', f3: 'Responde em <b>menos de uma hora</b>',
     nidoH: 'Sua base na cidade, a poucos passos do metrô',
     nidoP: 'Dois estúdios equipados para uma pessoa ou um casal: viagens a trabalho, estudos, consultas médicas ou um show. Cozinha completa, wi-fi e estacionamento incluído.',
@@ -294,7 +294,7 @@ T.fr = {
   alt1: 'Studio avec cuisine, lit et grande fenêtre à San Miguel', alt2: 'Piscine extérieure face à la mer à Concón',
   cap1: '<b>Nido</b>Studios à San Miguel, près du métro', cap2: '<b>Marea</b>Face à la mer à Concón',
   lead: 'Des appartements équipés pour arriver et s’installer : face à la mer ou en ville.',
-  cta1: 'Voir les appartements', ask: 'Nous contacter',
+  cta1: 'Voir les appartements', ask: 'Réserver',
   f1: '<b>Superhôte</b> sur Airbnb', f2: '<b>Coup de cœur voyageurs</b> pour les 3 appartements', f3: 'Réponse en <b>moins d’une heure</b>',
   nidoH: 'Votre pied-à-terre en ville, à deux pas du métro',
   nidoP: 'Deux studios équipés pour une personne ou un couple : voyages d’affaires, études, rendez-vous médicaux ou concert. Cuisine complète, wifi et stationnement inclus.',
@@ -327,7 +327,7 @@ T.zh = {
   alt1: 'San Miguel 带厨房、床和大窗户的单间公寓', alt2: 'Concón 面朝大海的室外泳池',
   cap1: '<b>Nido</b>San Miguel 单间公寓，靠近地铁', cap2: '<b>Marea</b>Concón 海滨',
   lead: '设施齐全的公寓，拎包入住：海边或城市。',
-  cta1: '查看公寓', ask: '咨询',
+  cta1: '查看公寓', ask: '预订',
   f1: 'Airbnb <b>超赞房东</b>', f2: '3 套公寓均获<b>房客推荐</b>', f3: '<b>一小时内</b>回复',
   nidoH: '城市落脚点，步行可达地铁',
   nidoP: '两套设施齐全的单间公寓，适合单人或情侣：出差、求学、就医或看演唱会。配有完整厨房、无线网络和停车位。',
@@ -419,7 +419,7 @@ const card = (u, k) => { const x = u.txt[k]; return `<article class="unit${u.wid
     <h3>${esc(u.name)}</h3><div class="meta">${esc(x.sub)}<br>${esc(x.guests)}</div>
     <div class="rate">★ ${u.rate.toFixed(2).replace('.', L.dec)} <small>${u.rev} ${esc(L.rev)}</small></div>
     <ul class="chips">${x.chips.map(c=>`<li>${esc(c)}</li>`).join('')}</ul>
-    <div class="row"><a class="btn solid" href="${u.url}">${esc(L.book)}</a><a class="btn ghost" href="${waLink(u.name)}">${esc(L.ask)}</a></div>
+    <div class="row"><a class="btn solid" href="${u.url}">${esc(L.book)}</a></div>
   </div></article>`; };
 const initGal = g => {
   const s = g.querySelector('.strip'), c = g.querySelector('.count'), n = s.children.length;
