@@ -118,6 +118,16 @@ h3{font-weight:400}
 .unit,.plate{background:var(--card)}
 .logo svg{border-radius:50%}
 .logo{text-transform:uppercase;letter-spacing:.18em;font-size:18px;font-weight:400}
+/* botón Reservar: despliega los anuncios de Airbnb */
+button.btn{font-family:inherit;background:none;color:inherit}
+#abrir-reservas::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+#abrir-reservas[aria-expanded=true]::after{transform:translateY(2px) rotate(225deg)}
+.reservas{display:grid;gap:10px;margin-top:16px;text-align:left}
+.reservas a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:10px 16px;border:1px solid var(--line);border-radius:14px;text-decoration:none;line-height:1.3}
+.reservas a:hover{border-color:currentColor}
+.reservas b{display:block;font-weight:600}
+.reservas small{color:var(--mute);font-size:14px}
+.reservas .nota{font-weight:600;font-size:15px;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -147,7 +157,8 @@ h3{font-weight:400}
   <div class="plate">
     <h1>Nido &amp; Marea</h1>
     <p data-t="lead">Departamentos equipados para llegar y quedarse: frente al mar o en la ciudad.</p>
-    <div class="row"><a class="btn solid" href="#marea" data-t="cta1">Ver departamentos</a><a class="btn ghost" href="#marea" data-t="ask">Reservar</a></div>
+    <div class="row"><a class="btn solid" href="#marea" data-t="cta1">Ver departamentos</a><button class="btn ghost" type="button" id="abrir-reservas" aria-expanded="false" aria-controls="lista-reservas" data-t="ask">Reservar</button></div>
+    <div class="reservas" id="lista-reservas" hidden></div>
   </div>
 </header>
 
@@ -446,6 +457,8 @@ const setLang = k => {
     box.innerHTML = units[z].map(u => card(u, k)).join('');
     box.querySelectorAll('.gal').forEach(initGal);
   }
+  document.getElementById('lista-reservas').innerHTML = [[units.marea, 'Concón'], [units.nido, 'San Miguel']].flatMap(([us, zona]) => us.map(u =>
+    `<a href="${esc(u.url)}"><span><b>${esc(u.name)}</b><small>${zona} · ${esc(u.txt[k].guests.split(' · ')[0])}</small></span><span class="nota">★ ${u.rate.toFixed(2).replace('.', L.dec)}</span></a>`)).join('');
   const canales = [];
   if (WA) canales.push(link(waLink(L.waStay), 'WhatsApp', true));
   if (IG) canales.push(link('https://www.instagram.com/' + IG + '/', 'Instagram @' + IG, !WA));
@@ -459,6 +472,10 @@ const setLang = k => {
   if (k === 'es') url.searchParams.delete('lang'); else url.searchParams.set('lang', k);
   history.replaceState(null, '', url);
 };
+const abrir = document.getElementById('abrir-reservas'), lista = document.getElementById('lista-reservas');
+const verReservas = v => { lista.hidden = !v; abrir.setAttribute('aria-expanded', v); };
+abrir.addEventListener('click', () => verReservas(lista.hidden));
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !lista.hidden) { verReservas(false); abrir.focus(); } });
 document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
 // Idioma inicial: ?lang=en|pt en el enlace, si no lo último elegido, si no el idioma del navegador.
 let guardado = null; try { guardado = localStorage.getItem('nm-lang'); } catch (e) {}
